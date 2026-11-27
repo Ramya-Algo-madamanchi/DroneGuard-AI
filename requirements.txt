@@ -1,10 +1,12 @@
-langchain
-langchain-core
-langchain-ollama
-torch
-torchvision
-transformers
-Pillow
-opencv-python
-streamlit
-pytest
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+langchain==1.5.2
+langchain-core==1.8.5
+langchain-ollama==1.2.0
+torch==2.15.0+cpu
+torchvision==0.29.2+cpu
+transformers==5.24.1
+Pillow==13.0.0
+opencv-python==5.1.0.95
+streamlit==1.67.0
+pytest==9.2.0
