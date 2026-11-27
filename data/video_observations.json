@@ -2,43 +2,103 @@
     {
         "frame_id": 0,
         "timestamp_seconds": 0.0,
-        "description": "a car parked in a parking with a sign on the side",
+        "description": "a parking lot full of cars",
         "source": "video"
     },
     {
-        "frame_id": 120,
+        "frame_id": 48,
         "timestamp_seconds": 2.0,
-        "description": "a car parked in a parking with a sign on the side",
+        "description": "a parking lot full of cars",
+        "source": "video"
+    },
+    {
+        "frame_id": 96,
+        "timestamp_seconds": 4.0,
+        "description": "a parking lot full of cars",
+        "source": "video"
+    },
+    {
+        "frame_id": 144,
+        "timestamp_seconds": 6.0,
+        "description": "a parking lot full of cars",
+        "source": "video"
+    },
+    {
+        "frame_id": 192,
+        "timestamp_seconds": 8.0,
+        "description": "a parking lot full of cars",
         "source": "video"
     },
     {
         "frame_id": 240,
-        "timestamp_seconds": 4.0,
-        "description": "a car parked in a parking with a sign on the side",
+        "timestamp_seconds": 10.0,
+        "description": "a parking lot full of cars",
         "source": "video"
     },
     {
-        "frame_id": 360,
-        "timestamp_seconds": 6.0,
-        "description": "a car parked in a parking with a sign on the side",
+        "frame_id": 288,
+        "timestamp_seconds": 12.0,
+        "description": "a lot of cars",
+        "source": "video"
+    },
+    {
+        "frame_id": 336,
+        "timestamp_seconds": 14.0,
+        "description": "a parking lot full of cars",
+        "source": "video"
+    },
+    {
+        "frame_id": 384,
+        "timestamp_seconds": 16.0,
+        "description": "a parking lot full of cars",
+        "source": "video"
+    },
+    {
+        "frame_id": 432,
+        "timestamp_seconds": 18.0,
+        "description": "a parking lot full of cars",
         "source": "video"
     },
     {
         "frame_id": 480,
-        "timestamp_seconds": 8.0,
-        "description": "a car parked in a parking with a person walking by",
+        "timestamp_seconds": 20.0,
+        "description": "a parking lot full of cars",
         "source": "video"
     },
     {
-        "frame_id": 600,
-        "timestamp_seconds": 10.0,
-        "description": "a car parked in a parking with a bike",
+        "frame_id": 528,
+        "timestamp_seconds": 22.0,
+        "description": "a parking lot full of cars",
+        "source": "video"
+    },
+    {
+        "frame_id": 576,
+        "timestamp_seconds": 24.0,
+        "description": "a parking lot full of cars",
+        "source": "video"
+    },
+    {
+        "frame_id": 624,
+        "timestamp_seconds": 26.0,
+        "description": "a lot of cars",
+        "source": "video"
+    },
+    {
+        "frame_id": 672,
+        "timestamp_seconds": 28.0,
+        "description": "a lot of cars",
         "source": "video"
     },
     {
         "frame_id": 720,
-        "timestamp_seconds": 12.0,
-        "description": "a car parked in a parking with a sign on the side",
+        "timestamp_seconds": 30.0,
+        "description": "a lot of cars",
+        "source": "video"
+    },
+    {
+        "frame_id": 768,
+        "timestamp_seconds": 32.0,
+        "description": "a lot of cars",
         "source": "video"
     }
 ]

@@ -1,16 +1,17 @@
+
 from src.video_tools import (
     search_video_observations,
     summarize_video
 )
 
-print("\nPERSON SEARCH:")
+print("\nCAR SEARCH:")
 print(search_video_observations.invoke({
-    "keyword": "person"
+    "keyword": "car"
 }))
 
-print("\nBIKE SEARCH:")
+print("\nPARKING SEARCH:")
 print(search_video_observations.invoke({
-    "keyword": "bike"
+    "keyword": "parking"
 }))
 
 print("\nVIDEO SUMMARY DATA:")

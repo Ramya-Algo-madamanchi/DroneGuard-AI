@@ -1,3 +1,4 @@
+
 from src.simulator import load_frames
 from src.frame_analyzer import analyze_frame
 from src.context_manager import ContextManager
@@ -95,28 +96,28 @@ def test_loitering_alert():
     assert loitering[0]["frame_ids"] == [9, 10]
 
 
-def test_video_person_search():
+def test_video_car_search():
 
     result = json.loads(
         search_video_observations.invoke({
-            "keyword": "person"
+            "keyword": "car"
         })
     )
 
-    assert result["total_matches"] == 1
-    assert result["observations"][0]["timestamp_seconds"] == 8.0
+    assert result["total_matches"] == 17
+    assert result["observations"][0]["timestamp_seconds"] == 0.0
+    assert result["observations"][-1]["timestamp_seconds"] == 32.0
 
 
-def test_video_bike_search():
+def test_video_parking_search():
 
     result = json.loads(
         search_video_observations.invoke({
-            "keyword": "bike"
+            "keyword": "parking"
         })
     )
 
-    assert result["total_matches"] == 1
-    assert result["observations"][0]["timestamp_seconds"] == 10.0
+    assert result["total_matches"] == 12
 
 
 def test_unknown_object():
@@ -136,4 +137,4 @@ def test_video_summary():
         summarize_video.invoke({})
     )
 
-    assert result["total_observations"] == 7
+    assert result["total_observations"] == 17

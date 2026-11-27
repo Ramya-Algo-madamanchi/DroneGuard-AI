@@ -45,10 +45,10 @@ python -m pytest tests/test_core.py -v
 | TC04 | Count distinct truck entries | 2 entry events | PASS |
 | TC05 | Detect possible smoke | HIGH alert with frame 8 | PASS |
 | TC06 | Detect possible loitering | Alert supported by frames 9 and 10 | PASS |
-| TC07 | Search person in video captions | Observation at 8 seconds | PASS |
-| TC08 | Search bike in video captions | Observation at 10 seconds | PASS |
+| TC07 | Search cars in video captions | 17 matching observations | PASS |
+| TC08 | Search parking in video captions | 12 matching observations | PASS |
 | TC09 | Search dog in video captions | Zero matching captions | PASS |
-| TC10 | Retrieve video summary observations | 7 sampled observations | PASS |
+| TC10 | Retrieve video summary observations | 17 sampled observations | PASS |
 
 ### Automated Test Summary
 
@@ -56,7 +56,7 @@ python -m pytest tests/test_core.py -v
 - Passed: 10
 - Failed: 0
 - Pass rate: 100%
-- Execution time: 1.32 seconds
+- Execution time: 0.26 seconds
 
 These tests evaluate core functionality using the demonstration dataset and stored video captions. They do not measure general-purpose vision or language model accuracy.
 
@@ -153,20 +153,29 @@ The caption was not independently validated against annotated ground truth.
 
 | Metric | Result |
 |---|---|
-| Video duration | 13.4 seconds |
-| Original frame rate | 60 FPS |
+| Video duration | 33.79 seconds |
+| Original frame rate | 24 FPS |
 | Sampling interval | 2 seconds |
-| Sampled observations | 7 |
+| Sampled observations | 17 |
+
+### Video Source
+
+[Aerial Footage of a Parking Area - Pexels](https://www.pexels.com/video/aerial-footage-of-a-parking-area-7409037/)
 
 ### Selected Generated Observations
 
 | Timestamp | Frame ID | Generated Caption |
 |---|---:|---|
-| 0 seconds | 0 | a car parked in a parking with a sign on the side |
-| 8 seconds | 480 | a car parked in a parking with a person walking by |
-| 10 seconds | 600 | a car parked in a parking with a bike |
+| 0 seconds | 0 | a parking lot full of cars |
+| 12 seconds | 288 | a lot of cars |
+| 24 seconds | 576 | a parking lot full of cars |
+| 32 seconds | 768 | a lot of cars |
 
-The observations demonstrate timestamp-based caption retrieval. Generated descriptions may contain inaccuracies and require human verification.
+All 17 sampled captions mention cars.
+Twelve captions mention parking.
+The captions are repetitive and do not identify pedestrians or bicycles.
+
+Generated captions require human verification.
 
 ## 8. Agent Experimentation
 
@@ -231,7 +240,9 @@ Question normalization was updated to remove trailing punctuation and normalize 
 
 The previously failed security alert query subsequently returned both expected alerts.
 
-## 9. Manual Agent Regression Results
+## 9. Historical Manual Agent Regression Results
+
+These results were recorded using the earlier video fixture. The replacement video requires a fresh manual agent regression test.
 
 | Question | Expected Result | Observed Status |
 |---|---|---|
@@ -341,3 +352,20 @@ DroneGuard AI successfully demonstrates simulated observation processing, contex
 The iterative testing process identified weaknesses in LLM-only reasoning and motivated the adoption of hybrid query routing.
 
 The prototype demonstrates functional feasibility while maintaining explicit limitations and human verification requirements.
+## 15. Final Agent Regression with Replacement Video
+
+| Test | Result |
+|---|---|
+| Blue truck entry count | PASS - 2 distinct entries |
+| Retrieve security alerts | PASS - 2 alerts |
+| Loitering evidence | PASS - Frames 9 and 10 |
+| Car observations | PARTIAL PASS - 17 matches retrieved, but response listed frame IDs instead of timestamps |
+| Unknown object handling | PASS - No matching dog captions, with uncertainty |
+| Video summarization | PASS - Grounded in sampled captions |
+
+- Fully passed: 5/6
+- Partially passed: 1/6
+- Automated tests: 10/10 passed in 0.26 seconds.
+
+The remaining limitation concerns LLM response formatting rather
+than retrieval correctness.

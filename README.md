@@ -140,7 +140,7 @@ This initializes the SQLite database, processes simulated frames, groups related
 
 ### Process actual video footage
 
-Place an appropriately licensed video at `data/sample.mp4`.
+Download the demonstration video from [Pexels](https://www.pexels.com/video/aerial-footage-of-a-parking-area-7409037/) and save it as `data/sample.mp4`. The video is not bundled in the repository.
 
 ```powershell
 python test_video.py
@@ -187,7 +187,7 @@ python benchmark.py
 | How many times did the blue truck enter? | Two distinct entry events |
 | Which frames support the loitering alert? | Frames 9 and 10 |
 | Show me all security alerts. | Smoke detection and possible loitering |
-| When was a person observed in the video? | 8 seconds, frame 480 |
+| When were cars observed in the video? | 17 matching sampled captions |
 | Was a dog observed in the video? | No matching sampled captions |
 | Summarize the actual video in one sentence. | Summary derived from stored captions |
 
@@ -206,15 +206,15 @@ python benchmark.py
 
 | Metric | Result |
 |---|---:|
-| Video duration | 13.4 seconds |
-| Original frame rate | 60 FPS |
+| Video duration | 33.79 seconds |
+| Original frame rate | 24 FPS |
 | Sampling interval | 2 seconds |
-| Captioned frames | 7 |
+| Captioned frames | 17 |
 | Vision model | BLIP |
 
 ### Automated Testing
 
-Ten automated core tests passed, covering frame processing, event grouping, security alerts and video caption retrieval.
+Ten automated core tests passed in 0.26 seconds, covering frame processing, event grouping, security alerts and video caption retrieval.
 
 ### Agent Experimentation
 
@@ -278,7 +278,7 @@ Generated suggestions were integrated and evaluated through local execution, obs
 
 - Drone telemetry is simulated rather than received from a live drone.
 - Actual video processing uses sampled frames rather than continuous real-time inference.
-- BLIP captions may contain inaccurate descriptions.
+- BLIP captions may contain inaccurate or repetitive descriptions and miss smaller objects.
 - Event grouping uses attribute matching and temporal thresholds rather than reliable object identity tracking.
 - Security alerts indicate possible incidents and require human verification.
 - The current database design is intended for a single demonstration session.
