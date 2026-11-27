@@ -1,0 +1,40 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Credentials
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Generated databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Model weights
+*.bin
+*.safetensors
+*.pt
+*.pth
+models/
+
+# Editor files
+.vscode/
+
+# Confidential documents and reports
+*.pdf
+
+# Local media (until sharing rights are verified)
+data/sample.mp4
+data/sample.jpg
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,44 @@
+[
+    {
+        "frame_id": 0,
+        "timestamp_seconds": 0.0,
+        "description": "a car parked in a parking with a sign on the side",
+        "source": "video"
+    },
+    {
+        "frame_id": 120,
+        "timestamp_seconds": 2.0,
+        "description": "a car parked in a parking with a sign on the side",
+        "source": "video"
+    },
+    {
+        "frame_id": 240,
+        "timestamp_seconds": 4.0,
+        "description": "a car parked in a parking with a sign on the side",
+        "source": "video"
+    },
+    {
+        "frame_id": 360,
+        "timestamp_seconds": 6.0,
+        "description": "a car parked in a parking with a sign on the side",
+        "source": "video"
+    },
+    {
+        "frame_id": 480,
+        "timestamp_seconds": 8.0,
+        "description": "a car parked in a parking with a person walking by",
+        "source": "video"
+    },
+    {
+        "frame_id": 600,
+        "timestamp_seconds": 10.0,
+        "description": "a car parked in a parking with a bike",
+        "source": "video"
+    },
+    {
+        "frame_id": 720,
+        "timestamp_seconds": 12.0,
+        "description": "a car parked in a parking with a sign on the side",
+        "source": "video"
+    }
+]

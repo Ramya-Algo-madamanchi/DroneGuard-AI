@@ -1,0 +1,23 @@
+[
+    {
+        "frames": 100,
+        "execution_time_seconds": 0.0011,
+        "frames_per_second": 89086.86,
+        "events": 6,
+        "alerts": 10
+    },
+    {
+        "frames": 1000,
+        "execution_time_seconds": 0.0036,
+        "frames_per_second": 278512.74,
+        "events": 6,
+        "alerts": 100
+    },
+    {
+        "frames": 10000,
+        "execution_time_seconds": 0.0488,
+        "frames_per_second": 204785.43,
+        "events": 6,
+        "alerts": 1000
+    }
+]

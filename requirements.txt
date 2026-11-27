@@ -1,0 +1,10 @@
+langchain
+langchain-core
+langchain-ollama
+torch
+torchvision
+transformers
+Pillow
+opencv-python
+streamlit
+pytest
